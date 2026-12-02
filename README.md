@@ -105,6 +105,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0412-fizz-buzz](https://github.com/manas0306-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [1108-defanging-an-ip-address](https://github.com/manas0306-ops/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manas0306-ops/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Simulation
 |  |
 | ------- |
@@ -120,6 +121,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0264-ugly-number-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0997-find-the-town-judge](https://github.com/manas0306-ops/LeetCode/tree/master/0997-find-the-town-judge) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Memoization
 |  |
 | ------- |
