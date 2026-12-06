@@ -98,6 +98,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 ## Greedy
 |  |
 | ------- |
+| [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
 | [1833-maximum-ice-cream-bars](https://github.com/manas0306-ops/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/manas0306-ops/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
@@ -108,6 +109,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0003-longest-substring-without-repeating-characters](https://github.com/manas0306-ops/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0412-fizz-buzz](https://github.com/manas0306-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [1108-defanging-an-ip-address](https://github.com/manas0306-ops/LeetCode/tree/master/1108-defanging-an-ip-address) |
+| [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manas0306-ops/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manas0306-ops/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -126,6 +128,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0264-ugly-number-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0997-find-the-town-judge](https://github.com/manas0306-ops/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manas0306-ops/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/manas0306-ops/LeetCode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -168,6 +171,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manas0306-ops/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
 | [1833-maximum-ice-cream-bars](https://github.com/manas0306-ops/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Heap (Priority Queue)
