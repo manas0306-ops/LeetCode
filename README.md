@@ -19,6 +19,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/manas0306-ops/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/manas0306-ops/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1833-maximum-ice-cream-bars](https://github.com/manas0306-ops/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
+| [2301-match-substring-after-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/manas0306-ops/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/manas0306-ops/LeetCode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
@@ -116,6 +117,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/manas0306-ops/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manas0306-ops/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2301-match-substring-after-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2942-find-words-containing-character](https://github.com/manas0306-ops/LeetCode/tree/master/2942-find-words-containing-character) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/manas0306-ops/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -137,6 +139,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0997-find-the-town-judge](https://github.com/manas0306-ops/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manas0306-ops/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
+| [2301-match-substring-after-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/manas0306-ops/LeetCode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -210,4 +213,8 @@ This is not Me. It's My Consistency That has a colour GREEN.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/manas0306-ops/LeetCode/tree/master/1201-ugly-number-iii) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
