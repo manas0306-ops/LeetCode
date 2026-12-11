@@ -91,6 +91,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0202-happy-number](https://github.com/manas0306-ops/LeetCode/tree/master/0202-happy-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/manas0306-ops/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manas0306-ops/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -123,6 +124,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [3561-resulting-string-after-adjacent-removals](https://github.com/manas0306-ops/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manas0306-ops/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
