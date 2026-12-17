@@ -100,6 +100,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/manas0306-ops/Leetcode/tree/master/0217-contains-duplicate) |
+| [0389-find-the-difference](https://github.com/manas0306-ops/LeetCode/tree/master/0389-find-the-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manas0306-ops/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manas0306-ops/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/manas0306-ops/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -120,6 +121,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/manas0306-ops/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0389-find-the-difference](https://github.com/manas0306-ops/LeetCode/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/manas0306-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [1108-defanging-an-ip-address](https://github.com/manas0306-ops/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
@@ -147,6 +149,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0202-happy-number](https://github.com/manas0306-ops/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/manas0306-ops/Leetcode/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0264-ugly-number-ii) |
+| [0389-find-the-difference](https://github.com/manas0306-ops/LeetCode/tree/master/0389-find-the-difference) |
 | [0997-find-the-town-judge](https://github.com/manas0306-ops/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manas0306-ops/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
@@ -178,6 +181,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0136-single-number](https://github.com/manas0306-ops/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/manas0306-ops/LeetCode/tree/master/0260-single-number-iii) |
+| [0389-find-the-difference](https://github.com/manas0306-ops/LeetCode/tree/master/0389-find-the-difference) |
 ## Graph Theory
 |  |
 | ------- |
