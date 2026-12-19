@@ -21,6 +21,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/manas0306-ops/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1672-richest-customer-wealth](https://github.com/manas0306-ops/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1833-maximum-ice-cream-bars](https://github.com/manas0306-ops/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/manas0306-ops/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/manas0306-ops/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2404-most-frequent-even-element](https://github.com/manas0306-ops/LeetCode/tree/master/2404-most-frequent-even-element) |
@@ -95,6 +96,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | ------- |
 | [0202-happy-number](https://github.com/manas0306-ops/LeetCode/tree/master/0202-happy-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/manas0306-ops/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/manas0306-ops/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manas0306-ops/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
@@ -128,6 +130,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [1108-defanging-an-ip-address](https://github.com/manas0306-ops/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/manas0306-ops/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/manas0306-ops/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/manas0306-ops/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manas0306-ops/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/2301-match-substring-after-replacement) |
