@@ -111,6 +111,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/manas0306-ops/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/manas0306-ops/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/manas0306-ops/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manas0306-ops/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -120,6 +121,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/manas0306-ops/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/manas0306-ops/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manas0306-ops/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/manas0306-ops/Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## String
@@ -136,6 +138,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manas0306-ops/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2942-find-words-containing-character](https://github.com/manas0306-ops/LeetCode/tree/master/2942-find-words-containing-character) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manas0306-ops/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/manas0306-ops/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manas0306-ops/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -165,6 +168,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [2404-most-frequent-even-element](https://github.com/manas0306-ops/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/manas0306-ops/LeetCode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manas0306-ops/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Memoization
 |  |
@@ -210,6 +214,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [1833-maximum-ice-cream-bars](https://github.com/manas0306-ops/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [2404-most-frequent-even-element](https://github.com/manas0306-ops/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manas0306-ops/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
