@@ -41,6 +41,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [1137-n-th-tribonacci-number](https://github.com/manas0306-ops/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/manas0306-ops/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/manas0306-ops/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/manas0306-ops/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
 | ------- |
@@ -136,6 +137,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/manas0306-ops/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/manas0306-ops/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manas0306-ops/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/manas0306-ops/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2942-find-words-containing-character](https://github.com/manas0306-ops/LeetCode/tree/master/2942-find-words-containing-character) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manas0306-ops/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -163,6 +165,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0997-find-the-town-judge](https://github.com/manas0306-ops/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manas0306-ops/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1400-construct-k-palindrome-strings](https://github.com/manas0306-ops/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/manas0306-ops/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/manas0306-ops/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2404-most-frequent-even-element](https://github.com/manas0306-ops/LeetCode/tree/master/2404-most-frequent-even-element) |
