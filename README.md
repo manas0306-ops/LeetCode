@@ -48,6 +48,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0009-palindrome-number](https://github.com/manas0306-ops/LeetCode/tree/master/0009-palindrome-number) |
 | [0202-happy-number](https://github.com/manas0306-ops/LeetCode/tree/master/0202-happy-number) |
 | [0264-ugly-number-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/manas0306-ops/LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/manas0306-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/manas0306-ops/Leetcode/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manas0306-ops/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -255,4 +256,8 @@ This is not Me. It's My Consistency That has a colour GREEN.
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/manas0306-ops/LeetCode/tree/master/1672-richest-customer-wealth) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/manas0306-ops/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
