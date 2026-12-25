@@ -52,6 +52,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0412-fizz-buzz](https://github.com/manas0306-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/manas0306-ops/Leetcode/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manas0306-ops/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/manas0306-ops/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/manas0306-ops/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/manas0306-ops/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -81,6 +82,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0129-sum-root-to-leaf-numbers](https://github.com/manas0306-ops/Leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0145-binary-tree-postorder-traversal](https://github.com/manas0306-ops/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/manas0306-ops/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -185,6 +187,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 |  |
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/manas0306-ops/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -200,6 +203,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0137-single-number-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/manas0306-ops/LeetCode/tree/master/0260-single-number-iii) |
 | [0389-find-the-difference](https://github.com/manas0306-ops/LeetCode/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/manas0306-ops/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Graph Theory
 |  |
 | ------- |
