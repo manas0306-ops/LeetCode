@@ -32,6 +32,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/manas0306-ops/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/manas0306-ops/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/manas0306-ops/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -118,6 +119,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [2567-minimum-score-by-changing-two-elements](https://github.com/manas0306-ops/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manas0306-ops/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/manas0306-ops/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -159,6 +161,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [2295-replace-elements-in-an-array](https://github.com/manas0306-ops/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/manas0306-ops/LeetCode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/manas0306-ops/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/manas0306-ops/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -179,6 +182,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/manas0306-ops/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manas0306-ops/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/manas0306-ops/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/manas0306-ops/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Memoization
 |  |
 | ------- |
