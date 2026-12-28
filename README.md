@@ -33,6 +33,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manas0306-ops/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/manas0306-ops/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/manas0306-ops/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/manas0306-ops/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -199,6 +200,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/manas0306-ops/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/manas0306-ops/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## DP on Trees
 |  |
 | ------- |
