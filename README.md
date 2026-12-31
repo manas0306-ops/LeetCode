@@ -12,6 +12,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 | [0213-house-robber-ii](https://github.com/manas0306-ops/Leetcode/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/manas0306-ops/Leetcode/tree/master/0217-contains-duplicate) |
 | [0260-single-number-iii](https://github.com/manas0306-ops/LeetCode/tree/master/0260-single-number-iii) |
+| [0283-move-zeroes](https://github.com/manas0306-ops/LeetCode/tree/master/0283-move-zeroes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manas0306-ops/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0746-min-cost-climbing-stairs](https://github.com/manas0306-ops/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/manas0306-ops/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -107,6 +108,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/manas0306-ops/LeetCode/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/manas0306-ops/LeetCode/tree/master/0283-move-zeroes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/manas0306-ops/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/manas0306-ops/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manas0306-ops/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
