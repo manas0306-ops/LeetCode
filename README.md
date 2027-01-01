@@ -101,6 +101,7 @@ This is not Me. It's My Consistency That has a colour GREEN.
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/manas0306-ops/LeetCode/tree/master/0278-first-bad-version) |
 | [0700-search-in-a-binary-search-tree](https://github.com/manas0306-ops/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [1201-ugly-number-iii](https://github.com/manas0306-ops/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/manas0306-ops/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -285,4 +286,8 @@ This is not Me. It's My Consistency That has a colour GREEN.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/manas0306-ops/LeetCode/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/manas0306-ops/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
